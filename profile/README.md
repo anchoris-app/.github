@@ -1,6 +1,6 @@
 # Anchoris
 
-Anchoris is an independent local-first workspace for Mac. It brings the files, notes, and web research behind a project together so you can see how they relate and pick up where you left off.
+Anchoris is a local-first workspace for Mac, built on the belief that everyone deserves a private space for work and life. It brings notes, files, and web research together in a folder you control.
 
 ## Why Anchoris exists
 
@@ -10,7 +10,7 @@ There is a practical problem, too. A project can stretch across documents, calen
 
 The same belief in putting people first shapes how Anchoris approaches payment. Too many AI products ask for a subscription before someone has had a chance to find out whether the product helps. A business should begin by making something genuinely useful to people. They deserve the chance to use Anchoris and judge its value before being asked to pay.
 
-[Read the founder’s full note](https://anchoris.app/about?utm_source=github&utm_medium=referral&utm_campaign=organization) · [Explore Anchoris](https://anchoris.app/?utm_source=github&utm_medium=referral&utm_campaign=organization) · [Get the Mac app](https://anchoris.app/download?utm_source=github&utm_medium=referral&utm_campaign=organization)
+[Read the founder’s full note](https://anchoris.app/about?utm_source=github&utm_medium=referral&utm_campaign=organization#why-i-built-anchoris) · [Explore Anchoris](https://anchoris.app/?utm_source=github&utm_medium=referral&utm_campaign=organization) · [Get the Mac app](https://anchoris.app/download?utm_source=github&utm_medium=referral&utm_campaign=organization)
 
 ## Two parts of Anchoris you can try from source
 
