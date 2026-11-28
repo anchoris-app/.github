@@ -14,13 +14,13 @@ a. · Creator of Anchoris
 
 | Project | How it fits into Anchoris |
 | --- | --- |
-| [Browser Capture](https://github.com/Yihmyqz/anchoris-browser-capture) | Bring a web page, passage, or figure into a local project. Inspect what the Chromium extension sends to your Mac, or run the [HTML cleaner](https://github.com/Yihmyqz/anchoris-browser-capture/tree/main/capture-cleaner) on a sample page and check that its caption, table, and source survive. |
-| [Anchoris Canvas](https://github.com/Yihmyqz/anchoris-canvas) | Connect research files, notes, and briefs visually on a canvas. [Export a sample](https://github.com/Yihmyqz/anchoris-canvas#try-the-example) to Markdown and follow those connections without installing the desktop app. |
+| [Browser Capture](https://github.com/anchoris-app/anchoris-browser-capture) | Bring a web page, passage, or figure into a local project. Inspect what the Chromium extension sends to your Mac, or run the [HTML cleaner](https://github.com/anchoris-app/anchoris-browser-capture/tree/main/capture-cleaner) on a sample page and check that its caption, table, and source survive. |
+| [Anchoris Canvas](https://github.com/anchoris-app/anchoris-canvas) | Connect research files, notes, and briefs visually on a canvas. [Export a sample](https://github.com/anchoris-app/anchoris-canvas#try-the-example) to Markdown and follow those connections without installing the desktop app. |
 
 ## Join in
 
-- **If you save research**, [tell us about one page you came back to](https://github.com/Yihmyqz/anchoris-browser-capture/issues/2). What helped you remember why you saved it?
-- **If a clip lost something**, [share a public example](https://github.com/Yihmyqz/anchoris-browser-capture/issues/new?template=capture.yml) and tell us what should have survived. A small HTML snippet can become a regression test.
-- **If you build tools for local files**, try reading the [canvas example](https://github.com/Yihmyqz/anchoris-canvas/blob/main/examples/research.canvas) in your own tool. We welcome examples, readers, and fixes.
+- **If you save research**, [tell us about one page you came back to](https://github.com/anchoris-app/anchoris-browser-capture/issues/2). What helped you remember why you saved it?
+- **If a clip lost something**, [share a public example](https://github.com/anchoris-app/anchoris-browser-capture/issues/new?template=capture.yml) and tell us what should have survived. A small HTML snippet can become a regression test.
+- **If you build tools for local files**, try reading the [canvas example](https://github.com/anchoris-app/anchoris-canvas/blob/main/examples/research.canvas) in your own tool. We welcome examples, readers, and fixes.
 
 The code in these two projects is source-available under PolyForm Noncommercial 1.0.0. To request separate permission for commercial reuse, or to reach the creator, email [sayhi@anchoris.app](mailto:sayhi@anchoris.app).
