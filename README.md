@@ -1,6 +1,6 @@
 # Anchoris on GitHub
 
-Anchoris is an independent local-first workspace for Mac. A project’s drafts, notes, and sources live in ordinary files you control. Its public components let you inspect what a web clip contains and take the relationships on a canvas into another tool.
+Anchoris is an independent local-first workspace for Mac. It grew out of a concern about how much of our lives and work large cloud services now hold, and a belief that everyone deserves a private space of their own. It also addresses a familiar problem. When a project is spread across tools, it gets hard to see how the pieces fit together or where to resume. The public projects here show how two parts of Anchoris address those concerns.
 
 Start with the [Anchoris project and community page](https://github.com/anchoris-app). You’ll find the [browser capture tools](https://github.com/anchoris-app/anchoris-browser-capture), the [canvas format and Markdown exporter](https://github.com/anchoris-app/anchoris-canvas), and ways to contribute a real example.
 
