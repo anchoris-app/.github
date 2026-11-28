@@ -18,7 +18,7 @@ The same belief in putting people first shapes how Anchoris approaches payment. 
 | --- | --- |
 | [Browser Capture](https://github.com/anchoris-app/anchoris-browser-capture) | Bring a web page, passage, or figure into a local project. Inspect what the Chromium extension sends to your Mac, or run the [HTML cleaner](https://github.com/anchoris-app/anchoris-browser-capture/tree/main/capture-cleaner) on a sample page and check that its caption, table, and source survive. |
 | [Anchoris Canvas](https://github.com/anchoris-app/anchoris-canvas) | Connect research files, notes, and briefs visually on a canvas. [Export a sample](https://github.com/anchoris-app/anchoris-canvas#try-the-example) to Markdown and follow those connections without installing the desktop app. |
-| [HTML to Markdown](https://github.com/anchoris-app/anchoris-browser-capture/tree/main/html-to-markdown) | Turn a saved HTML file into a Markdown note you can take to another editor. Try it with your own local file or a small sample. |
+| [Local HTML to Markdown](https://github.com/anchoris-app/anchoris-browser-capture/tree/main/html-to-markdown) | Turn a saved HTML file into a Markdown note you can take to another editor. Try it with your own local file or a small sample. |
 | [Diagnostics Redactor](https://github.com/anchoris-app/anchoris-diagnostics-redactor) | See what a support log would reveal before you share it. Run the invented sample locally and compare the original with the redacted copy. |
 
 ## Join in
