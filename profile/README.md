@@ -12,12 +12,14 @@ The same belief in putting people first shapes how Anchoris approaches payment. 
 
 [Read the founder’s full note](https://anchoris.app/about?utm_source=github&utm_medium=referral&utm_campaign=organization#why-i-built-anchoris) · [Explore Anchoris](https://anchoris.app/?utm_source=github&utm_medium=referral&utm_campaign=organization) · [Get the Mac app](https://anchoris.app/download?utm_source=github&utm_medium=referral&utm_campaign=organization)
 
-## Two parts of Anchoris you can try from source
+## Four parts of Anchoris you can try from source
 
 | Project | How it fits into Anchoris |
 | --- | --- |
 | [Browser Capture](https://github.com/anchoris-app/anchoris-browser-capture) | Bring a web page, passage, or figure into a local project. Inspect what the Chromium extension sends to your Mac, or run the [HTML cleaner](https://github.com/anchoris-app/anchoris-browser-capture/tree/main/capture-cleaner) on a sample page and check that its caption, table, and source survive. |
 | [Anchoris Canvas](https://github.com/anchoris-app/anchoris-canvas) | Connect research files, notes, and briefs visually on a canvas. [Export a sample](https://github.com/anchoris-app/anchoris-canvas#try-the-example) to Markdown and follow those connections without installing the desktop app. |
+| [HTML to Markdown](https://github.com/anchoris-app/anchoris-browser-capture/tree/main/html-to-markdown) | Turn a saved HTML file into a Markdown note you can take to another editor. Try it with your own local file or a small sample. |
+| [Diagnostics Redactor](https://github.com/anchoris-app/anchoris-diagnostics-redactor) | See what a support log would reveal before you share it. Run the invented sample locally and compare the original with the redacted copy. |
 
 ## Join in
 
@@ -27,4 +29,4 @@ The same belief in putting people first shapes how Anchoris approaches payment. 
 
 If you share these convictions about privacy, how people work, or how software earns trust, you can help shape Anchoris. Designers, developers, and people with a real workflow to share are welcome. [Tell the creator what you’d like to contribute](mailto:sayhi@anchoris.app?subject=Building%20Anchoris).
 
-The code in these two projects is source-available under PolyForm Noncommercial 1.0.0. For commercial reuse outside the public license’s permitted purposes, request written permission at [sayhi@anchoris.app](mailto:sayhi@anchoris.app).
+The code in these public projects is source-available under PolyForm Noncommercial 1.0.0. For commercial reuse outside the public license’s permitted purposes, request written permission at [sayhi@anchoris.app](mailto:sayhi@anchoris.app).
